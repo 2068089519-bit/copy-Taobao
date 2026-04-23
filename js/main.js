@@ -42,6 +42,7 @@
         createNoResultModal();
         createSideNavModals();
         bindEvents();
+        updateUserUI();
     }
     
     function createLoginModal() {
@@ -606,24 +607,8 @@
     }
     
     function bindEvents() {
-        var loginBtn = document.querySelector('.left-1');
-        var registerBtn = document.querySelector('.left-2');
         var cartLink = document.querySelector('.shopping-cart a');
         var favoriteLink = document.querySelector('.favorite a');
-        
-        if (loginBtn) {
-            loginBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                showModal('login-modal');
-            });
-        }
-        
-        if (registerBtn) {
-            registerBtn.addEventListener('click', function(e) {
-                e.preventDefault();
-                showModal('register-modal');
-            });
-        }
         
         var sideUserLogin = document.querySelector('.user ul li:first-child a');
         var sideUserRegister = document.querySelector('.user ul li:nth-child(2) a');

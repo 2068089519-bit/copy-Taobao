@@ -15,11 +15,9 @@ function head(){
 		arr.push(aN[i]);
 	}
 	// 当鼠标移至导航元素上时，背景图片开始跳动
-	oDaoHang.onmouseover = jump();
-	// oUl_1.onmouseover = jump();
-	// oDaoHang.onmouseout = function(){
-	// 	clearInterval(timer);
-	// }
+	if (oDaoHang) {
+		oDaoHang.onmouseover = jump;
+	}
 	function jump(){
 		// 通过设置flag,再根据flag的值来进行背景图片位置的切换，从而时背景图片实现上下跳动的动态效果
 		var flag = true;
