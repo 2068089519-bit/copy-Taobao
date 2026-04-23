@@ -1377,22 +1377,59 @@ body {
 }
 
 #market {
-    background: #fff;
+    background: linear-gradient(180deg, #ff6537 0%, #ff5500 100%);
     border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    box-shadow: 0 4px 20px rgba(255, 85, 0, 0.2);
     overflow: hidden;
+}
+
+#market .title {
+    background: rgba(255, 255, 255, 0.1);
 }
 
 #market ._li {
     transition: all 0.2s;
+    position: relative;
+}
+
+#market ._li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background: transparent;
+    transition: background 0.2s;
+}
+
+#market ._li:hover::before {
+    background: #fff;
 }
 
 #market ._li:hover {
-    background: #fff5f0;
+    background: rgba(255, 255, 255, 0.15);
 }
 
-#market ._li:hover .p1 {
-    color: #ff4400;
+#market ._li .p1 a {
+    transition: color 0.2s;
+}
+
+#market ._li:hover .p1 a {
+    transform: translateX(2px);
+}
+
+#market ._li .zhan1 {
+    transition: color 0.2s;
+}
+
+#market ._li:hover .zhan1 {
+    color: #fff !important;
+}
+
+#market .right {
+    border-radius: 0 8px 8px 0;
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.1);
 }
 
 #main {
@@ -1477,4 +1514,338 @@ body {
     .coupon-list {
         flex-direction: column;
     }
+}
+
+/* 现代化UI增强样式 */
+body {
+    background: linear-gradient(180deg, #f8f8f8 0%, #f0f0f0 100%);
+}
+
+#search {
+    background: linear-gradient(180deg, #fff 0%, #fffbf8 100%) !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+#search .search-bg {
+    position: relative;
+}
+
+.search .title a {
+    transition: all 0.2s ease;
+    border-radius: 4px 4px 0 0;
+}
+
+.search .title a:hover {
+    background: rgba(255, 68, 0, 0.1);
+}
+
+.search .form .text {
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search .form .text:focus {
+    box-shadow: 0 0 0 3px rgba(255, 68, 0, 0.1);
+}
+
+.search .form .submit {
+    transition: all 0.2s ease;
+}
+
+.search .form .submit:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(255, 68, 0, 0.3);
+}
+
+.search ul li a {
+    transition: color 0.2s ease;
+    position: relative;
+}
+
+.search ul li a::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: #ff4400;
+    transition: width 0.2s ease;
+}
+
+.search ul li a:hover::after {
+    width: 100%;
+}
+
+.nav li a {
+    position: relative;
+}
+
+.nav li a::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: #ff4400;
+    transition: width 0.2s ease;
+    border-radius: 1px;
+}
+
+.nav li:hover a::after {
+    width: calc(100% - 16px);
+}
+
+#guessYouLike {
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+#guessYouLike li {
+    transition: all 0.3s ease;
+}
+
+#guessYouLike li:hover {
+    transform: translateY(-4px);
+}
+
+#guessYouLike .content {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+#guessYouLike .wrap {
+    border-radius: 8px;
+    border: 1px solid transparent;
+}
+
+#guessYouLike .wrap:hover {
+    border-color: #ff4400;
+    box-shadow: 0 8px 24px rgba(255, 68, 0, 0.15);
+}
+
+.slide {
+    border-radius: 12px !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+.slide .btn {
+    background: rgba(255, 255, 255, 0.9) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 4px;
+    border-radius: 12px !important;
+    width: auto !important;
+    height: auto !important;
+    min-width: 60px;
+}
+
+.slide .btn li {
+    transition: all 0.3s ease;
+}
+
+.slide .btn li.active {
+    background: linear-gradient(135deg, #ff6600 0%, #ff4400 100%) !important;
+    transform: scale(1.2);
+}
+
+.slide .btnL,
+.slide .btnR {
+    background: rgba(255, 255, 255, 0.95) !important;
+    color: #333 !important;
+    border-radius: 0 4px 4px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease;
+}
+
+.slide .btnR {
+    border-radius: 4px 0 0 4px;
+}
+
+.slide .btnL:hover,
+.slide .btnR:hover {
+    background: #ff4400 !important;
+    color: #fff !important;
+    transform: scale(1.05);
+}
+
+#headwrap {
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+#head .left a,
+#head .right a {
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+#head .left a::after,
+#head .right a::after {
+    content: '';
+    position: absolute;
+    bottom: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 1px;
+    background: #fff;
+    transition: width 0.2s ease;
+    opacity: 0.6;
+}
+
+#head .left a:hover::after,
+#head .right a:hover::after {
+    width: calc(100% - 12px);
+}
+
+/* 登录模态框增强样式 */
+.modal-overlay {
+    backdrop-filter: blur(4px);
+}
+
+.login-modal,
+.register-modal {
+    background: linear-gradient(180deg, #fff 0%, #fafafa 100%);
+}
+
+.modal-header h2 {
+    background: linear-gradient(135deg, #ff6600 0%, #ff4400 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.btn-login,
+.btn-register {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-login::before,
+.btn-register::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-login:hover::before,
+.btn-register:hover::before {
+    left: 100%;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="tel"] {
+    transition: all 0.2s ease;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="password"]:focus,
+.form-group input[type="tel"]:focus {
+    border-color: #ff4400;
+    box-shadow: 0 0 0 3px rgba(255, 68, 0, 0.1);
+    transform: translateY(-1px);
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #ff6600 0%, #ff4400 100%);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #ff7700 0%, #ff5500 100%);
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#guessYouLike li {
+    animation: fadeInUp 0.4s ease forwards;
+}
+
+#guessYouLike li:nth-child(1) { animation-delay: 0.05s; }
+#guessYouLike li:nth-child(2) { animation-delay: 0.1s; }
+#guessYouLike li:nth-child(3) { animation-delay: 0.15s; }
+#guessYouLike li:nth-child(4) { animation-delay: 0.2s; }
+#guessYouLike li:nth-child(5) { animation-delay: 0.25s; }
+
+/* 搜索热词标签样式 */
+.search .hot {
+    background: rgba(255, 68, 0, 0.1);
+    padding: 2px 8px;
+    border-radius: 10px;
+    color: #ff4400 !important;
+}
+
+.search .hot-2 {
+    background: rgba(198, 0, 0, 0.1);
+    padding: 2px 8px;
+    border-radius: 10px;
+    color: #c60000 !important;
+}
+
+/* 头部下拉菜单增强 */
+#head .right .li-1 ul {
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border: none !important;
+}
+
+#head .right .li-1 li:hover {
+    background: linear-gradient(90deg, rgba(255, 68, 0, 0.08) 0%, transparent 100%);
+}
+
+#head .right .navigation .ul-1 {
+    border-radius: 0 0 8px 8px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+    border: none !important;
+}
+
+/* 搜索栏高级搜索链接 */
+.search .adv-search {
+    transition: color 0.2s ease;
+    display: flex;
+    align-items: center;
+    height: 40px;
+}
+
+.search .adv-search::after {
+    content: '›';
+    margin-left: 2px;
+    font-size: 14px;
+}
+
+/* 导航分隔线 */
+.nav .iconfont.icon-shuxian {
+    color: #e0e0e0;
+    font-size: 12px;
+    margin: 0 8px;
 }

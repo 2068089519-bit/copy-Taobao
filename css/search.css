@@ -1,5 +1,5 @@
 /*搜索栏样式！！！！！！！！！！！！！*/
-.search{ display: inline-block; width:658px; height:86px; font-size:12px; position:relative; margin-top: 30px; }
+.search{ display: inline-block; width:658px; height:auto; min-height:86px; font-size:12px; position:relative; margin-top: 30px; padding-bottom: 8px; }
 .search form{ display: inline-block; }
 .search .title a{ float:left; width:50px; height:25px; line-height:25px; text-align:center; color:#FF4400; }
 .search .title a:hover{ background:#F9E6E6; color:#C60000; }
@@ -21,9 +21,9 @@
 .search .adv-search{ float:left; width:24px; height:40px; margin-top:5px; padding-left:8px; }
 .search .adv-search:hover{ color:#FF4400; }
 
-.search ul{ margin-bottom:0; height:12px; }
-.search li{ float:left; height:12px; margin:9px 9px 0 0; }
-.search li a{ color:#666666; }
+.search ul{ margin-bottom:0; height:auto; min-height:24px; line-height:24px; padding-top: 4px; }
+.search li{ float:left; height:auto; margin:0 12px 6px 0; line-height:20px; }
+.search li a{ color:#666666; display: inline-block; line-height:20px; }
 .search li a:hover{ color:#FF4400; }
 .search .more{ margin-left:33px; }
 .search .hot{ color:#FF4400; }
